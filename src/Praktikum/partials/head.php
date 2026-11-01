@@ -16,5 +16,5 @@
     <meta property="og:type" content="website">
 
     <link rel="icon" type="image/svg+xml"
-      href="/Praktikum/gearforge_logo.svg">
+      href="/Praktikum/favicon.ico">
 </head>
