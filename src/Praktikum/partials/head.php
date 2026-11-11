@@ -15,6 +15,6 @@
 
     <meta property="og:type" content="website">
 
-    <link rel="icon" type="image/svg+xml"
-      href="/Praktikum/favicon.ico">
+    <link rel="icon" type="image/x-icon"
+      href="/Praktikum/favicon.ico?v=4">
 </head>
