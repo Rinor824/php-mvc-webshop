@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="de">
 
@@ -68,7 +67,8 @@ require __DIR__ . '/partials/head.php'; ?>
                     <select id="warenkorb"
                             name="warenkorb[]"
                             multiple
-                            size="3">
+                            size="3"
+                            required>
 
                         <option value="1">Gaming Maus</option>
                         <option value="2">Mechanische Tastatur</option>
