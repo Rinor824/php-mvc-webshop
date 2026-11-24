@@ -3,14 +3,11 @@
 <html lang="de">
 
 <?php $seitentitel = "GearForge Versand";
+$untertitel = "Versandverwaltung";
 require __DIR__ . '/partials/head.php'; ?>
 
 <body>
-
-    <header>
-        <h1>GearForge</h1>
-        <p>Versandverwaltung</p>
-    </header>
+    <?php require __DIR__ . '/partials/header.php'; ?>
 
     <?php require __DIR__ . '/partials/nav.php'; ?>
 

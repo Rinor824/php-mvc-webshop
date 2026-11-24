@@ -2,14 +2,12 @@
 <html lang="de">
 
 <?php $seitentitel = "GearForge Bestellseite";
+$untertitel = "Dein Shop für Gaming-Zubehör";
 require __DIR__ . '/partials/head.php'; ?>
 
 <body>
 
-    <header>
-        <h1>GearForge</h1>
-        <p>Dein Shop für Gaming-Zubehör</p>
-    </header>
+    <?php require __DIR__ . '/partials/header.php'; ?>
 
     <?php require __DIR__ . '/partials/nav.php'; ?>
 
