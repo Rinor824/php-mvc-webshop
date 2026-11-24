@@ -1,3 +1,3 @@
 <footer>
-    <p>&copy; 2024 GearForge<p>
+    <p>&copy; <?php echo date("Y"); ?> GearForge</p>
 </footer>
