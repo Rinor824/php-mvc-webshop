@@ -1,4 +1,4 @@
 <header>
     <h1>GearForge</h1>
-    <p><?= $untertitel ?></p>
+    <p><?= $untertitel ?? '' ?></p>
 </header>
