@@ -34,9 +34,9 @@ SET time_zone = "+00:00";
 --
 
 INSERT INTO `article` (`article_id`, `name`, `picture`, `price`) VALUES
-(1, 'Salami', 'pizza.png', 8.57),
-(2, 'Margherita', 'pizza.png', 12.5),
-(3, 'Hawaii', 'pizza.png', 11.99);
+(1, 'Gaming Maus', 'Gaming_Maus.png', 12.99),
+(2, 'Mechanische Tastatur', 'Tastatur.png', 11.99),
+(3, 'Gaming Headset', 'Gaming_Headset.png', 14.99);
 
 -- --------------------------------------------------------
 
