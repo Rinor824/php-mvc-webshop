@@ -54,7 +54,6 @@ $year = date("Y");
             <p>Die folgenden Ordner helfen Ihnen beim Arbeiten mit den bereitgestellten Inhalten:</p>
             <ul>
                 <li><strong>Praktikum</strong> – Hier bearbeiten Sie die Praktikumsaufgaben.</li>
-                <li><strong>Klausuren</strong> – Enthält frühere Prüfungsaufgaben.</li>
                 <li><strong>Spielwiese</strong> – Zum Ausprobieren und Testen eigener Ideen.</li>
                 <li><strong>Demos</strong> – Zum Experimentieren mit den Vorlesungsdemos.</li>
                 <li><strong>EWA_Framework</strong> – MVC-Architektur inkl. „Getting started“-Anleitung.</li>
@@ -67,7 +66,6 @@ $year = date("Y");
             </div>
             <div class="flex-container">
                 <a class="flex-item" href="./EWA_Framework">EWA_Framework &copy;</a>
-                <a href="./Klausuren" class="flex-item">Altklausuren</a>
             </div>
             <div class="flex-container">
                 <a href="https://lernen.h-da.de/course/view.php?id=18875" class="flex-item" target="_blank">Moodlekurs <span aria-hidden="true">↗</span></a>
